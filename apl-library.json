@@ -1,0 +1,20 @@
+{
+  "name": "ws4py",
+  "package": "ws4py",
+  "version": "1.0.0",
+  "title": "مكتبة ws4py — مكتبة ws4py للغة APL للغة APL",
+  "description": "مكتبة ws4py للغة APL. كلمات عربية للغة APL تلف حزمة ws4py.",
+  "entry": "ws4py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ws4py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ws4py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ws4py"
+}
